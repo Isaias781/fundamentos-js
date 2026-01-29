@@ -1,3 +1,90 @@
+@import url('https://fonts.googleapis.com/css2?family=Playwrite+ES&display=swap');
+
+/* RESET BÁSICO */
+* {
+    box-sizing: border-box;
+}
+
+/* BODY */
 body {
-     font-family: "Alumni Sans Inline One", sans-serif;
+    margin: 0;
+    font-family: "Playwrite ES", cursive;
+    background-color: #fff;
+}
+
+/* UTILIDADES */
+.mt-2 {
+    margin-top: 1.5rem;
+}
+
+/* CONTENEDOR */
+.container {
+    width: 95%;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+/* HEADER */
+header {
+    padding: 1rem 0;
+}
+
+.logo {
+    font-size: 1.4rem;
+    color: #6a5acd;
+    font-weight: 600;
+    text-decoration: none;
+    margin-right: 1rem;
+}
+
+/* NAV */
+nav {
+    display: flex;
+    gap: 0.6rem;
+    flex-wrap: wrap;
+}
+
+/* BOTONES */
+.btn {
+    padding: 0.55rem 1.3rem;
+    border-radius: 999px;
+    font-size: 0.85rem;
+    font-weight: 500;
+    text-decoration: none;
+    display: inline-block;
+    text-transform: lowercase;
+    color: #fff;
+}
+
+/* COLORES */
+.btn-primary {
+    background-color: #1f3d3d;
+}
+
+.btn-secondary {
+    background-color: #18a999;
+}
+
+.btn-success {
+    background-color: #2ecc71;
+}
+
+.btn-danger {
+    background-color: #ff3b3b;
+}
+
+/* CARD */
+article {
+    margin-top: 1rem;
+    border-radius: 0.5rem;
+    overflow: hidden;
+}
+
+article img {
+    width: 100%;
+    display: block;
+}
+
+.card-body {
+    padding: 1rem;
 }
