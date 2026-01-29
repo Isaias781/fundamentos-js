@@ -22,7 +22,7 @@ const suma = () => {
     let suma = Number(valor1) + Number(valor2);
     //perseInt() floatInt()  
     const label = document.getElementById("suma");
-    label.textContent = "el resultado es:" + suma;
+    label.textContent = "el resultado es: " + suma;
     console.log("@@@ suma =>", suma);
     if (suma > 100 && suma < 199) {
         console.log("@@@ mayor que 100=>", suma);
